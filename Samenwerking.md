@@ -51,12 +51,27 @@ Wij werken in twee verschillende groepen.
 * Sammy
   * Elkaar evt vragen stellen wanneer dit nodig is. Je kan hierbij elkaar taggen in het project board en via die manier vragen om hulp. Of simpelweg via Teams.
 * Sascha 
-  * Misschien via whatsapp of teams duidelijk stellen wat de doelen zijn per dag. DIt via een teams groepsapp te communiceren.
+  * Misschien via whatsapp of teams duidelijk stellen wat de doelen zijn per dag. Dit valt via een teams groepsapp te communiceren.
 
 ### Hoe gaat de samenwerking?
-Over het algemeen gaat de samenwerking Helemal moi, dit is wat we anders gaan doen:
+Over het algemeen gaat de samenwerking prima en dit is wat we anders gaan doen:
 
-* Met zn drieeen communiceren wat we per dag doen en elkaar hiervan op de hoogte houden.
+* Met z'n drieën communiceren wat we per dag doen en elkaar hiervan op de hoogte houden.
 
 # Algemene samenwerking
+Aangezien ik in theorie alleen heb gewerkt, was er niet echt sprake van een directe samenwerking. Wel heb ik ervoor gezorgd dat ik op de hoogte was van waar Sammy en Zainab mee bezig waren. Ik had toegang tot hun repo en tevens kon ik het project board bekijken. Zo was ik nauw verbonden in hun versie van het project. Ik heb inspiratie gehaald uit hun werk, omdat ik bepaalde elementen erg creatief bedacht vond. Zo hadden zij een hele leuke animatie aan hun POST toegevoegd, wat de site wat speelser maakte. 
 
+Via Whatsapp heb ik tevens gevraagd of we af en toe een stand up konden houden zodat ik nog meer inzicht had in waar zij op dat moment mee bezig waren. Zelf gaf ik vervolgens ook aan waar ik mee wilde werken en wat ik wilde maken. 
+
+<img width="923" alt="image" src="https://github.com/saschavanvliet/pleasurable-ui/assets/144007519/57315908-8a2f-46e6-ae75-8b5f1e98ab83">
+
+Hierboven zie je een voorbeeld van hoe zij hun project board hebben ingedeeld. Op basis van de verschillende labels die ze hebben gebruikt kan ik goed zien wat zij bijvoorbeeld wel en niet doen of wat ze al geïmplementeerd hadden. Aangezien er niet staat wat er exact wanneer wordt gedaan, heb ik dus gebruik gemaakt van de standups.
+
+# Samenwerking feedback geven medestudenten
+Wij moesten peer-feedback geven aan studenten werken aan het Redpers project. Zo heb ik feedback gegeven in Portflow op de presentatie van Kaan. Op deze manier zie je dus dat ik gestructureerd feedback kan geven. Ik maak namelijk gebruik van de Sandwich-methode waarbij ik eerst iets positiefs vertel, daarna iets wat wellicht beter zou kunnen en vervolgens geef ik weer een positief puntje. 
+
+## 2.3.2 | Sprint 11: Presentatie Redpers, Peer Feedback
+
+Wiki: Jullie hebben als groepje goed iteratief gewerkt in jullie wiki en daarnaast is het duidelijk wie wat wanneer heeft gedaan. Ik mis wel nog een iets uitgebreidere uitleg met betrekking tot de code in jouw stukje. Voor iemand die niet in de code zit is het wellicht lastig om te begrijpen waarom bepaalde ontwerpkeuzes gemaakt zijn en hoe de interactie exact werkt. Wel vind ik het goed dat er filmpjes in de wiki zijn toegevoegd zodat je precies weet hoe stukjes op de website eruit zien.
+
+Presentatie: In de presentatie heb je goed verwoord wat jullie hebben gemaakt. Hier leg je wel de ontwerpkeuzes uit. Op deze manier is jullie denkproces ook goed navolgbaar. De presentatie was goed ingedeeld met een duidelijke introductie en je bent ingegaan op de inhoud. Je hebt tevens de website laten zien met de verschillende subpagina's en je hebt uitgelegd hoe de interactie werkt. Concluderend was het een goede gestructureerde presentatie dat de inhoud van de stof omvatte.
