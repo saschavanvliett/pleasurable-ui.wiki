@@ -1,5 +1,4 @@
-# Kampvuursessie 1
-In deze issue gaan wij uitleggen wat wij vinden van de huidige samenwerking.
+# Kampvuursessie 
 
 ## Wat willen jullie opleveren?
 * Wij willen een ontwerp voor Red Pers aanleveren
@@ -59,4 +58,5 @@ Over het algemeen gaat de samenwerking Helemal moi, dit is wat we anders gaan do
 
 * Met zn drieeen communiceren wat we per dag doen en elkaar hiervan op de hoogte houden.
 
-# Kampvuursessie 2
+# Algemene samenwerking
+
